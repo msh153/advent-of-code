@@ -1,0 +1,19 @@
+let start = 50;
+let zeroCounter;
+document.querySelector("body > main > article > pre > code")
+.textContent.split('\n')
+.forEach(e=> (
+(
+    (e[0] == 'L' ? 
+        (
+            (
+                (
+                    start - (+e.substring(1))  < 0  ?
+                    (start = (100 + (start - (+e.substring(1)))))
+                    :
+                     (start = (start - (+e.substring(1))))
+                 ) && console.log(start)
+            )
+    )
+: (console.log(start = start + +e.substring(1) )) 
+ ))))
